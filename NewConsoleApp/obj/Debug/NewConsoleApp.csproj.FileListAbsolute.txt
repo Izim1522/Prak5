@@ -1,0 +1,7 @@
+D:\работа\visual\prak5\MyConsoleProject-master\NewConsoleApp\bin\Debug\NewConsoleApp.exe.config
+D:\работа\visual\prak5\MyConsoleProject-master\NewConsoleApp\bin\Debug\NewConsoleApp.exe
+D:\работа\visual\prak5\MyConsoleProject-master\NewConsoleApp\bin\Debug\NewConsoleApp.pdb
+D:\работа\visual\prak5\MyConsoleProject-master\NewConsoleApp\obj\Debug\NewConsoleApp.csproj.AssemblyReference.cache
+D:\работа\visual\prak5\MyConsoleProject-master\NewConsoleApp\obj\Debug\NewConsoleApp.csproj.CoreCompileInputs.cache
+D:\работа\visual\prak5\MyConsoleProject-master\NewConsoleApp\obj\Debug\NewConsoleApp.exe
+D:\работа\visual\prak5\MyConsoleProject-master\NewConsoleApp\obj\Debug\NewConsoleApp.pdb
